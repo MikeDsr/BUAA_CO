@@ -1,4 +1,4 @@
-module p4_test;
+module p6_test;
 
 	// Inputs
 	reg clk;
